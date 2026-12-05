@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المشاريع والمهارات | مؤنس أبوالهول</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #090b10;
+      --card-bg: #111622;
+      --gold: #f5b041;
+      --cyan: #00d2ff;
+      --text-main: #f0f4f8;
+      --text-muted: #94a3b8;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      background-image: radial-gradient(circle at 20% 80%, rgba(245, 176, 65, 0.08), transparent 40%);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 8%;
+      background: rgba(17, 22, 34, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo { font-size: 1.5rem; font-weight: 900; color: var(--gold); }
+    .logo span { color: var(--cyan); }
+
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(245, 176, 65, 0.15);
+      color: var(--gold);
+    }
+
+    .container { padding: 3.5rem 8%; max-width: 1150px; margin: auto; }
+
+    /* بطاقة مشروع التخرج المميزة */
+    .grad-project {
+      background: linear-gradient(145deg, #131a29, #0d111a);
+      border: 1px solid rgba(245, 176, 65, 0.35);
+      border-radius: 20px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+      animation: zoomIn 0.8s ease forwards;
+    }
+
+    .grad-badge {
+      background: var(--gold);
+      color: #090b10;
+      font-weight: 900;
+      padding: 0.3rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+
+    .grad-project h2 { font-size: 1.9rem; margin-bottom: 1rem; color: var(--text-main); }
+    .grad-project p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1.5rem; font-size: 1.05rem; }
+
+    .tech-stack { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .tech-pill {
+      background: rgba(0, 210, 255, 0.12);
+      border: 1px solid rgba(0, 210, 255, 0.3);
+      color: var(--cyan);
+      padding: 0.35rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* شريط المهارات المتحرك */
+    .skills-section h3 { font-size: 1.5rem; color: var(--gold); margin-bottom: 1.5rem; }
+
+    .skill-bar-box { margin-bottom: 1.2rem; }
+    .skill-info { display: flex; justify-content: space-between; margin-bottom: 0.4rem; font-weight: 600; }
+    .progress-bg {
+      width: 100%;
+      height: 10px;
+      background: #1e2638;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--cyan), var(--gold));
+      border-radius: 10px;
+      animation: fillBar 1.5s ease-out forwards;
+    }
+
+    /* التذييل والتواصل */
+    .contact-footer {
+      margin-top: 3.5rem;
+      padding: 2rem;
+      background: var(--card-bg);
+      border-radius: 16px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .contact-footer h3 { color: var(--gold); margin-bottom: 0.6rem; }
+    .contact-footer p { color: var(--text-muted); margin-bottom: 1.2rem; }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background: #25D366;
+      color: #090b10;
+      font-weight: 800;
+      padding: 0.75rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .whatsapp-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3); }
+
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes fillBar {
+      from { width: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">M<span>.</span>ABUALHOUL</div>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="academic.html">المسيرة الدراسية</a></li>
+      <li><a href="projects.html" class="active">المشاريع والمهارات</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <!-- مشروع التخرج -->
+    <div class="grad-project">
+      <span class="grad-badge">مشروع التخرج الجامعي</span>
+      <h2>منظومة إدارة متكاملة ومرتبطة بمتجر إلكتروني</h2>
+      <p>
+        نظام برمجي متكامل مستضاف على خادم (Server-Hosted)، يربط بين لوحة الإدارة المركزية والمتجر الإلكتروني للعملاء، مع دعم مصادقة المستخدمين، إدارة الطلبات والمخزون، وبوابات الدفع الإلكتروني.
+      </p>
+      <div class="tech-stack">
+        <span class="tech-pill">PHP Backend</span>
+        <span class="tech-pill">SQL Server / MySQL</span>
+        <span class="tech-pill">HTML5 & CSS3</span>
+        <span class="tech-pill">JavaScript</span>
+        <span class="tech-pill">System Analysis</span>
+      </div>
+    </div>
+
+    <!-- المهارات التقنية -->
+    <div class="skills-section">
+      <h3>المستوى التقني والبرمجي</h3>
+
+      <div class="skill-bar-box">
+        <div class="skill-info"><span>تحليل النظم وقواعد البيانات (SQL Server / MySQL)</span><span>90%</span></div>
+        <div class="progress-bg"><div class="progress-fill" style="width: 90%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-info"><span>تطوير الويب (HTML, CSS, JS, PHP)</span><span>92%</span></div>
+        <div class="progress-bg"><div class="progress-fill" style="width: 92%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-info"><span>البرمجة الأكاديمية (C / C++ / VB.NET)</span><span>85%</span></div>
+        <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-info"><span>تطوير تطبيقات الموبايل (Flutter & Dart)</span><span>80%</span></div>
+        <div class="progress-bg"><div class="progress-fill" style="width: 80%;"></div></div>
+      </div>
+    </div>
+
+    <!-- التواصل -->
+    <div class="contact-footer">
+      <h3>للتواصل الأكاديمي أو المشاريع البرمجية</h3>
+      <p>مؤنس أحمد أبوالهول — يفرن، ليبيا | مؤسس A_S_K Store</p>
+      <a href="https://wa.me/218931803680" target="_blank" class="whatsapp-btn">تواصل عبر واتساب: 0931803680</a>
+    </div>
+  </div>
+
+</body>
+</html>

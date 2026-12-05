@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المسيرة الدراسية | مؤنس أبوالهول</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #090b10;
+      --card-bg: #111622;
+      --gold: #f5b041;
+      --cyan: #00d2ff;
+      --text-main: #f0f4f8;
+      --text-muted: #94a3b8;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      background-image: radial-gradient(circle at 80% 15%, rgba(0, 210, 255, 0.07), transparent 40%);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 8%;
+      background: rgba(17, 22, 34, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo { font-size: 1.5rem; font-weight: 900; color: var(--gold); }
+    .logo span { color: var(--cyan); }
+
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(245, 176, 65, 0.15);
+      color: var(--gold);
+    }
+
+    .container { padding: 3.5rem 8%; max-width: 1200px; margin: auto; }
+
+    .header-box {
+      text-align: center;
+      margin-bottom: 3rem;
+      animation: fadeDown 0.8s ease forwards;
+    }
+
+    .header-box h1 { font-size: 2.3rem; color: var(--gold); margin-bottom: 0.5rem; }
+    .header-box p { color: var(--text-muted); font-size: 1.05rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 16px;
+      padding: 1.8rem;
+      position: relative;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(25px);
+      animation: cardPop 0.7s ease forwards;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.1s; }
+    .card:nth-child(2) { animation-delay: 0.2s; }
+    .card:nth-child(3) { animation-delay: 0.3s; }
+    .card:nth-child(4) { animation-delay: 0.4s; }
+    .card:nth-child(5) { animation-delay: 0.5s; }
+    .card:nth-child(6) { animation-delay: 0.6s; }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--cyan);
+    }
+
+    .card-tag {
+      font-size: 0.8rem;
+      color: var(--cyan);
+      background: rgba(0, 210, 255, 0.1);
+      padding: 0.25rem 0.75rem;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 0.8rem;
+    }
+
+    .card h3 { font-size: 1.25rem; margin-bottom: 0.6rem; color: var(--text-main); }
+    .card p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
+
+    .next-page {
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .btn-next {
+      display: inline-block;
+      padding: 0.85rem 2rem;
+      background: linear-gradient(135deg, var(--gold), #d68910);
+      color: #090b10;
+      font-weight: 700;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn-next:hover { transform: scale(1.05); }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes cardPop {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">M<span>.</span>ABUALHOUL</div>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="academic.html" class="active">المسيرة الدراسية</a></li>
+      <li><a href="projects.html">المشاريع والمهارات</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="header-box">
+      <h1>السجل الأكاديمي والمقررات الدراسية</h1>
+      <p>قسم برمجة وتحليل نظم — المعهد العالي للعلوم والتقنية يفرن</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <span class="card-tag">البرمجة الهيكلية والكائنية</span>
+        <h3>لغات C و C++</h3>
+        <p>بناء الخوارزميات، هياكل البيانات، التعامل مع الذاكرة والمصفوفات، وتنفيذ التطبيقات البرمجية عبر بيئات Turbo C++ و Code::Blocks.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-tag">تطوير تطبيقات سطح المكتب</span>
+        <h3>لغة VB.NET</h3>
+        <p>تصميم واجهات المستخدم الرسومية (GUI) وربط التطبيقات المكتبية مع قواعد البيانات لإدارة المؤسسات والمبيعات.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-tag">إدارة البيانات</span>
+        <h3>قواعد البيانات SQL Server & MySQL</h3>
+        <p>تحليل وتصميم الجداول، العلاقات (ERD)، كتابة الاستعلامات المتقدمة، وتأمين البيانات للأنظمة الإدارية والمتاجر.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-tag">الوسائط والتصميم</span>
+        <h3>نظم الوسائط المتعددة (Multimedia)</h3>
+        <p>دمج النصوص، المؤثرات الصوتية، الرسوميات، والحركة التفاعلية؛ وإنجاز 4 مشاريع عروض تقديمية متكاملة في المقرر.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-tag">التحليل والتوثيق</span>
+        <h3>منهجية البحث العلمي وتحليل النظم</h3>
+        <p>إعداد دراسات الجدوى، توثيق دورة حياة تطوير البرمجيات (SDLC)، وصياغة خطط البحث الأكاديمي لمشاريع التخرج.</p>
+      </div>
+
+      <div class="card">
+        <span class="card-tag">الويب والتقنيات الحديثة</span>
+        <h3>تطوير الويب والواجهات البرمجية</h3>
+        <p>تطبيق المفاهيم الأكاديمية في بناء أنظمة ويب متكاملة باستخدام PHP و HTML/CSS/JS وربطها بالخوادم.</p>
+      </div>
+    </div>
+
+    <div class="next-page">
+      <a href="projects.html" class="btn-next">الانتقال إلى مشروع التخرج والمهارات العملية ←</a>
+    </div>
+  </div>
+
+</body>
+</html>
